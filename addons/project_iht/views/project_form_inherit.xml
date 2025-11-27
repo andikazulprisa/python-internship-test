@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="project_form_inherit_iht" model="ir.ui.view">
+        <field name="name">project.form.iht</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+        
+            <xpath expr="//group" position="inside">
+                <field name="lokasi_proyek"/>
+                <field name="source_aplikasi_pendukung"/>
+                <field name="daftar_perkerja_remote"/>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>
